@@ -26,6 +26,11 @@ I keep closing from the inside.
 Then "you", last — some words grow heavier
 once they have a name.
 
+The keyboard offered to finish my sentence —
+it knew the words better than I did —
+and still I let the cursor blink,
+and blink, and blink.
+
 My thumb hovered over Send
 the way you hover over a name in a crowd:
 almost touching, already gone.
